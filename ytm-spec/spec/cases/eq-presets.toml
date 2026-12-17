@@ -1,0 +1,4 @@
+bin.name = "ytm-spec"
+args = ["eq-presets"]
+status.code = 0
+fs.sandbox = true

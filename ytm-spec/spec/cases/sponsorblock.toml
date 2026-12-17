@@ -1,0 +1,4 @@
+bin.name = "ytm-spec"
+args = ["sponsorblock"]
+status.code = 0
+fs.sandbox = true

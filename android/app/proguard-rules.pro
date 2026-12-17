@@ -1,0 +1,3 @@
+-keep class com.grapedjuice.ytmrs.AndroidBridge { *; }
+-keep class com.grapedjuice.ytmrs.MainActivity { *; }
+-keep class com.google.androidgamesdk.** { *; }

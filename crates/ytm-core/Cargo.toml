@@ -1,0 +1,45 @@
+[package]
+name = "ytm-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+base64.workspace = true
+bytes.workspace = true
+cpal.workspace = true
+fluent-bundle.workspace = true
+futures-util.workspace = true
+hex.workspace = true
+hmac.workspace = true
+jiff.workspace = true
+lofty.workspace = true
+mdns-sd.workspace = true
+mp4ameta.workspace = true
+mpeg2ts-reader.workspace = true
+parking_lot.workspace = true
+rand.workspace = true
+realfft.workspace = true
+reqwest.workspace = true
+roxmltree.workspace = true
+rquickjs.workspace = true
+rustfft.workspace = true
+rustls.workspace = true
+rusty-opus.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha1.workspace = true
+sha2.workspace = true
+symphonia.workspace = true
+tokio.workspace = true
+tokio-tungstenite.workspace = true
+tracing.workspace = true
+unic-langid.workspace = true
+url.workspace = true
+uuid.workspace = true
+
+[target.'cfg(target_os = "android")'.dependencies]
+jni.workspace = true
+ndk-context.workspace = true
+log.workspace = true

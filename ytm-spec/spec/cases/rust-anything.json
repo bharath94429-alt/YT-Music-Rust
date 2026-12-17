@@ -1,0 +1,12 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "ytm-spec",
+  "run": [
+    "eq-presets",
+    "locales-themes",
+    "sponsorblock",
+    "lyrics-lrc",
+    "shazam-sig"
+  ],
+  "timeout_secs": 30
+}

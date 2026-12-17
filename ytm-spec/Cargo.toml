@@ -1,0 +1,10 @@
+[package]
+name = "ytm-spec"
+version = "0.4.2"
+edition = "2024"
+
+[dependencies]
+ytm-core = { path = "../crates/ytm-core" }
+serde_json = "1.0"
+
+[workspace]
